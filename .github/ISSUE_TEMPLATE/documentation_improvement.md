@@ -11,7 +11,7 @@ labels: "Docs, Needs Assignment"
 
 \[this should provide the location of the documentation, e.g. "acnportal.acnsim.models" or the URL of the documentation, e.g. "<https://acnportal.readthedocs.io/en/latest/acnsim/models.html>"]
 
-**Note**: You can check the latest versions of the docs on `master` [here](https://acnportal.readthedocs.io/en/latest/index.html).
+**Note**: You can check the latest versions of the docs on `main` [here](https://acnportal.readthedocs.io/en/latest/index.html).
 
 #### Documentation problem
 

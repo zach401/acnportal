@@ -64,8 +64,8 @@ We use a development process similar to that of [NumPy](<https://numpy.org/devdo
     -   Pull the latest changes from upstream:
     
         ```bash
-        git checkout master
-        git pull upstream master
+        git checkout main
+        git pull upstream main
         ```
 
     -   Create a branch for the feature you want to work on. Since the branch name will appear in the merge message, use a sensible name. Here
