@@ -1,18 +1,21 @@
-# This workflows will upload a Python Package using Twine when a release is created
-# For more information see: https://help.github.com/en/actions/language-and-framework-guides/using-python-with-github-actions#publishing-to-package-registries
+# This workflow builds the package and uploads it to PyPI when a release is created.
+# It authenticates with PyPI trusted publishing, so no PyPI credentials are stored in the repo.
+# For more information see: https://docs.pypi.org/trusted-publishers/
 
 name: Upload Python Package
 
 on:
   release:
-    types: 
-      - created
+    types:
+      - published
   workflow_dispatch:
 
 jobs:
-  deploy:
+  build:
 
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
 
     steps:
     - uses: actions/checkout@v6
@@ -23,11 +26,31 @@ jobs:
     - name: Install dependencies
       run: |
         python -m pip install --upgrade pip
-        pip install build twine
-    - name: Build and publish
-      env:
-        TWINE_USERNAME: ${{ secrets.PYPI_USERNAME }}
-        TWINE_PASSWORD: ${{ secrets.PYPI_PASSWORD }}
+        pip install build
+    - name: Build
       run: |
         python -m build
-        twine upload dist/*
+    - name: Store the distribution packages
+      uses: actions/upload-artifact@v7
+      with:
+        name: dist
+        path: dist/
+
+  publish:
+
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org/p/acnportal
+    permissions:
+      id-token: write
+
+    steps:
+    - name: Download the distribution packages
+      uses: actions/download-artifact@v8
+      with:
+        name: dist
+        path: dist/
+    - name: Publish to PyPI
+      uses: pypa/gh-action-pypi-publish@release/v1
