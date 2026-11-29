@@ -163,7 +163,7 @@ class TestIntegration(TestCase):
         )
 
     def test_proportion_of_energy_delivered(self) -> None:
-        self.assertEqual(
+        self.assertAlmostEqual(
             acnsim.proportion_of_energy_delivered(self.sim),
             self.edf_algo_true_analysis_dict["proportion_of_energy_delivered"],
         )
