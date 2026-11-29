@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/zach401/acnportal.svg?branch=master)](https://travis-ci.org/zach401/acnportal)
+[![Build Status](https://github.com/zach401/acnportal/actions/workflows/python-test.yml/badge.svg?branch=main)](https://github.com/zach401/acnportal/actions/workflows/python-test.yml)
 [![Codacy Badge](https://api.codacy.com/project/badge/Grade/c357a20f61f941688c157ce21de905b7)](https://www.codacy.com/manual/Caltech_ACN/acnportal?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=zach401/acnportal&amp;utm_campaign=Badge_Grade)
 <a href="https://github.com/psf/black"><img alt="Code style: black" src="https://img.shields.io/badge/code%20style-black-000000.svg"></a>
 [![DOI](https://zenodo.org/badge/134629497.svg)](https://zenodo.org/badge/latestdoi/134629497)
@@ -59,7 +59,7 @@ documentation suggestion, please submit the issue through Github and
 follow the templates outlined there.
 
 If you are contributing code to the project, please view the 
-contributing guidelines [here.](https://github.com/zach401/acnportal/master/CONTRIBUTING.md)
+contributing guidelines [here.](https://github.com/zach401/acnportal/blob/main/CONTRIBUTING.md)
 
 ## Questions
 

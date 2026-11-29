@@ -14,7 +14,7 @@ import numpy as np
 # noinspection PyProtectedMember
 from pydoc import locate
 import warnings
-import pkg_resources
+import importlib.metadata
 import pandas
 
 PD_BACKWARDS_COMPAT_VERSION = "1.2"
@@ -409,7 +409,7 @@ class BaseSimObj:
         # empty, indicating the first level of the recursive call.
         acnportal_version, dependency_versions = None, None
         if first_call:
-            acnportal_version = pkg_resources.require("acnportal")[0].version
+            acnportal_version = importlib.metadata.version("acnportal")
             dependency_versions = {
                 "numpy": np.__version__,
                 "pandas": pandas.__version__,
@@ -662,7 +662,7 @@ class BaseSimObj:
         # Check current versions of acnportal and certain dependencies
         # against serialized versions.
         if acnportal_version is not None:
-            current_version = pkg_resources.require("acnportal")[0].version
+            current_version = importlib.metadata.version("acnportal")
             if current_version != acnportal_version:
                 warnings.warn(
                     f"Version {acnportal_version} of input acnportal "
