@@ -1,0 +1,13 @@
+# Keep the versions of GitHub Actions used in .github/workflows up to date.
+# See https://docs.github.com/code-security/dependabot/working-with-dependabot/dependabot-options-reference
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      # Open one PR for all action updates instead of one per action.
+      github-actions:
+        patterns:
+          - "*"
