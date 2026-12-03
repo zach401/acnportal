@@ -25,10 +25,10 @@ project = "ACN Research Portal"
 copyright = "2019, Caltech"
 author = "Zachary Lee, Daniel Johansson"
 
-# The full version, including alpha/beta/rc tags, read from the installed package
+# The full X.Y.Z version, read from the installed package. Releases use all three
+# parts, so the short version is the same as the full one.
 release = importlib.metadata.version("acnportal")
-# The short X.Y version
-version = ".".join(release.split(".")[:2])
+version = release
 
 
 # -- General configuration ---------------------------------------------------
