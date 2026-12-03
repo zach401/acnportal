@@ -22,7 +22,7 @@ sys.path.insert(0, os.path.abspath(".."))
 
 project = "ACN Research Portal"
 copyright = "2019, Caltech"
-author = "Zachary Lee, Daniel Johansson"
+author = "Zachary Lee, Sunash Sharma, Daniel Johansson"
 
 # The short X.Y version
 version = "0.1"
@@ -134,7 +134,7 @@ latex_documents = [
         master_doc,
         "acnsim.tex",
         "acnsim Documentation",
-        "Zachary Lee, Daniel Johansson",
+        author,
         "manual",
     ),
 ]
