@@ -21,7 +21,7 @@ sys.path.insert(0, os.path.abspath(".."))
 # -- Project information -----------------------------------------------------
 
 project = "ACN Research Portal"
-copyright = "2019, Caltech"
+copyright = "2019 California Institute of Technology; 2026 Zachary Lee and acnportal contributors"
 author = "Zachary Lee, Sunash Sharma, Daniel Johansson"
 
 # The short X.Y version
