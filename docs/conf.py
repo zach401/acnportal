@@ -23,7 +23,7 @@ sys.path.insert(0, os.path.abspath(".."))
 
 project = "ACN Research Portal"
 copyright = "2019, Caltech"
-author = "Zachary Lee, Daniel Johansson"
+author = "Zachary Lee, Sunash Sharma, Daniel Johansson"
 
 # The full X.Y.Z version, read from the installed package. Releases use all three
 # parts, so the short version is the same as the full one.
@@ -135,7 +135,7 @@ latex_documents = [
         master_doc,
         "acnsim.tex",
         "acnsim Documentation",
-        "Zachary Lee, Daniel Johansson",
+        author,
         "manual",
     ),
 ]

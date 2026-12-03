@@ -5,7 +5,7 @@ with open("README.md", "r") as fh:
 setuptools.setup(
     name="acnportal",
     version="0.3.3",
-    author="Zachary Lee, Sunash Sharma",
+    author="Zachary Lee, Sunash Sharma, Daniel Johansson",
     author_email="ev-help@caltech.edu",
     url="https://github.com/zach401/acnportal",
     description="A package of tools for large-scale EV charging research.",
