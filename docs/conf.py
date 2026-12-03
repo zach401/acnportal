@@ -22,7 +22,7 @@ sys.path.insert(0, os.path.abspath(".."))
 # -- Project information -----------------------------------------------------
 
 project = "ACN Research Portal"
-copyright = "2019, Caltech"
+copyright = "2019 California Institute of Technology; 2023-2026 Zachary Lee and acnportal contributors"
 author = "Zachary Lee, Sunash Sharma, Daniel Johansson"
 
 # The full X.Y.Z version, read from the installed package. Releases use all three
