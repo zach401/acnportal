@@ -12,6 +12,7 @@
 # add these directories to sys.path here. If the directory is relative to the
 # documentation root, use os.path.abspath to make it absolute, like shown here.
 #
+import importlib.metadata
 import os
 import sys
 
@@ -24,10 +25,10 @@ project = "ACN Research Portal"
 copyright = "2019, Caltech"
 author = "Zachary Lee, Daniel Johansson"
 
+# The full version, including alpha/beta/rc tags, read from the installed package
+release = importlib.metadata.version("acnportal")
 # The short X.Y version
-version = "0.1"
-# The full version, including alpha/beta/rc tags
-release = "0.1"
+version = ".".join(release.split(".")[:2])
 
 
 # -- General configuration ---------------------------------------------------
